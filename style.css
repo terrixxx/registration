@@ -1,0 +1,520 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: #f5f2eb;
+    color: #34413a;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-weight: 300;
+}
+
+.website {
+    width: 100%;
+    max-width: 710px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: #f4f1e9;
+    overflow: hidden;
+}
+
+/* HEADER */
+
+.header {
+    min-height: 70px;
+    padding: 12px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    background: #f5f2eb;
+    
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #687e68;
+    text-decoration: none;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 25px;
+    white-space: nowrap;
+}
+
+.brand-icon {
+    width: 37px;
+    height: 37px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #7fa77c;
+    background: #dce9cf;
+    font-size: 29px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.navigation a {
+    color: #55574f;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color .2s;
+}
+
+.navigation a:hover,
+.footer a:hover {
+    color: #159c83;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 330px;
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+
+    background-image: url("https://avatars.mds.yandex.net/i?id=2caf2aece75cbb543e5bfa8fc06fd7f7b010d7fd-4971670-images-thumbs&n=13");
+    background-position: center 48%;
+    background-size: cover;
+}
+
+.hero-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(19, 57, 48, .42),
+        rgba(27, 65, 48, .12)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding: 43px 0 25px 12%;
+    color: #fff;
+}
+
+.hero h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(42px, 7vw, 59px);
+    font-weight: 400;
+    line-height: 1.22;
+    letter-spacing: .2px;
+}
+
+.hero-content p {
+    margin: 8px 0 24px;
+    color: #dce9b8;
+    font-size: 17px;
+    line-height: 1.35;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-left: 15px;
+    padding: 10px 22px;
+    color: #4e6556;
+    background: rgba(245, 242, 226, .84);
+    border-radius: 2px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.learn-more {
+    position: absolute;
+    z-index: 1;
+    right: 12%;
+    bottom: 37px;
+    color: #53634f;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+
+/* WHY CHOOSE US */
+
+.why {
+    min-height: 300px;
+    padding: 48px 12%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    background: #f5f2eb;
+}
+
+.why-copy {
+    flex: 1;
+}
+
+.why h2,
+.subscription h2 {
+    color: #35453d;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.why-copy p {
+    margin-top: 12px;
+    color: #79a68c;
+    font-size: 16px;
+    line-height: 1.25;
+}
+
+.join-button {
+    display: inline-block;
+    margin: 40px 0 0 20px;
+    color: #647267;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.why-image {
+    width: 38%;
+    height: 220px;
+    object-fit: cover;
+}
+
+
+/* BENEFITS */
+
+.benefits {
+    min-height: 300px;
+    padding: 12px 9% 20px;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(24, 61, 37, .58),
+            rgba(24, 61, 37, .62)
+        ),
+        url("https://avatars.mds.yandex.net/i?id=46a9b498e23c594fcda4fc6adfd8c7ccf7b2efda-4306866-images-thumbs&n=13") center/cover;
+}
+
+.benefits > h2 {
+    margin-bottom: 10px;
+    color: #e6e6c7;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 12px;
+    column-gap: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.benefit img {
+    width: 112px;
+    height: 112px;
+    max-width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(235, 238, 210, .55);
+}
+
+.benefit h3 {
+    margin-top: 3px;
+    color: #dce4b7;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+
+/* SUBSCRIPTION */
+
+.subscription {
+    min-height: 280px;
+    padding: 20px 8% 24px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 25px;
+    background: #f5f2eb;
+}
+
+.subscription-copy {
+    flex: 1;
+    padding-top: 5px;
+}
+
+.subscription h2 {
+    font-size: 23px;
+}
+
+.free-trial {
+    margin-top: 2px;
+    color: #9bb89d;
+    font-size: 14px;
+}
+
+.benefits-intro {
+    margin-top: 20px;
+    color: #718276;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.subscription ul {
+    margin: 12px 0 0 16px;
+    color: #78877a;
+    font-size: 13px;
+    line-height: 1.25;
+    list-style-type: disc;
+}
+
+.subscription li {
+    margin-bottom: 4px;
+}
+
+.signup-form {
+    width: 42%;
+    min-height: 245px;
+    padding: 15px 13px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #fff;
+    border: 1px solid #e7e7df;
+    box-shadow: 0 2px 9px rgba(50, 60, 45, .06);
+}
+
+.signup-form h2 {
+    margin-bottom: 5px;
+    text-align: center;
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #46566b;
+}
+
+.signup-form input {
+    width: 100%;
+    padding: 9px 7px;
+    border: 0;
+    border-bottom: 1px solid #e5e8e1;
+    outline: none;
+    font: inherit;
+    font-size: 12px;
+}
+
+.signup-form input:focus {
+    border-bottom-color: #159c83;
+}
+
+.signup-form button {
+    margin-top: 3px;
+    padding: 9px;
+    border: 0;
+    background: #12a58d;
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.signup-form > p {
+    text-align: center;
+    color: #a0a39a;
+    font-size: 10px;
+}
+
+.signup-form > p a {
+    color: #159c83;
+    text-decoration: none;
+}
+
+
+/* FOOTER */
+
+.footer {
+    min-height: 90px;
+    padding: 17px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #c9d7e7;
+}
+
+.footer-links {
+    display: flex;
+    gap: 45px;
+}
+
+.footer-links div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.footer a {
+    color: #4c5961;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+.payment-icons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.payment-icons span {
+    width: 29px;
+    height: 29px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #f4f5ef;
+    color: #4270a0;
+    font-size: 8px;
+    font-weight: 600;
+}
+
+.payment-icons .mastercard {
+    color: #e5a04d;
+    font-size: 23px;
+    text-shadow: 5px 0 #d94f54;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 12px 15px;
+        flex-wrap: wrap;
+    }
+
+    .brand {
+        font-size: 22px;
+    }
+
+    .navigation {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 300px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding-left: 7%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .why {
+        padding: 35px 7%;
+        gap: 18px;
+    }
+
+    .why-image {
+        width: 42%;
+        height: 190px;
+    }
+
+    .why h2 {
+        font-size: 21px;
+    }
+
+    .why-copy p {
+        font-size: 14px;
+    }
+
+    .benefits {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .benefit img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .benefit h3 {
+        font-size: 12px;
+    }
+
+    .subscription {
+        padding: 20px 5%;
+        gap: 14px;
+    }
+
+    .subscription h2 {
+        font-size: 19px;
+    }
+
+    .signup-form {
+        width: 46%;
+        padding: 12px 9px;
+    }
+
+    .footer {
+        padding: 16px 5%;
+        gap: 10px;
+    }
+
+    .footer-links {
+        gap: 18px;
+    }
+}
+
+
+@media (max-width: 390px) {
+
+    .why {
+        padding: 28px 5%;
+    }
+
+    .why-image {
+        height: 165px;
+    }
+
+    .benefit img {
+        width: 78px;
+        height: 78px;
+    }
+
+    .footer-links {
+        gap: 12px;
+    }
+
+    .payment-icons {
+        gap: 4px;
+    }
+
+}
